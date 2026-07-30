@@ -1,0 +1,76 @@
+# ============================
+# Flutter
+# ============================
+
+**/build/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+.pub-cache/
+pubspec.lock
+
+# Keep pubspec.lock for apps (comment the line above if you want to track it)
+# !pubspec.lock
+
+# Flutter Generated
+.flutter-plugins
+.metadata
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Linux
+*.swp
+*~
+.directory
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# ============================
+# C++
+# ============================
+
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/Makefile
+**/CTestTestfile.cmake
+**/Testing/
+**/build/
+
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.exe
+*.so
+*.dylib
+
+# Keep CMake configuration
+!backend_cpp/CMakeLists.txt
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
+
+# Coverage
+coverage/
+*.gcda
+*.gcno
+
+# Temporary files
+tmp/
+temp/
